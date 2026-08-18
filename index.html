@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#eef5fb" />
+  <title>Apollo's Care Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-go="0">🐾 Apollo's Care Guide</a>
+      <div class="device-switch" role="group" aria-label="Preview size">
+        <button class="device-btn active" data-device="desktop" type="button">Desktop</button>
+        <button class="device-btn" data-device="mobile" type="button">Mobile</button>
+      </div>
+      <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="tip-menu">☰ Tips</button>
+      <nav class="tip-menu" id="tip-menu" aria-label="Care tip menu">
+        <button data-go="0">🏠 Welcome</button>
+        <button data-go="1">🥣 Meals</button>
+        <button data-go="2">🧪 Probiotic</button>
+        <button data-go="3">🪮 Grooming</button>
+        <button data-go="4">😴 Recovery</button>
+        <button data-go="5">🩺 Health Watch</button>
+        <button data-go="6">🎮 Play & Purr</button>
+      </nav>
+    </header>
+
+    <main class="deck" aria-live="polite">
+      <section class="slide active" data-slide="0">
+        <div class="slide-grid hero-grid">
+          <div class="copy">
+            <div class="eyebrow">A tiny royal handbook 👑</div>
+            <h1>Hi hoomans,<br><span>I’m Apollo!</span> ♡</h1>
+            <p class="lead">Thanks for keeping me comfy while I recover.</p>
+            <p class="script">Please paws and read my royal routine. 🐾</p>
+            <div class="tags"><span>🐾 Blue point mitted ragdoll</span><span>🤍 Family care guide</span></div>
+            <div class="apollo-bubble">“I have very specific standards. You’re welcome.” 😌</div>
+          </div>
+          <div class="photo blob"><img src="apollo-hero.jpg" alt="Apollo, a blue point mitted ragdoll cat" /></div>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="1">
+        <div class="slide-grid">
+          <div class="copy">
+            <div class="eyebrow">Tip 1 of 5 · Meals & Water</div>
+            <h2>My menu is <span>purr-scription only.</span></h2>
+            <div class="rule-card warning">🚫 <strong>No treats. Nothing else.</strong> Only my Royal Canin Renal dry food.</div>
+            <div class="check-stack">
+              <button class="check-toggle" data-key="meal-am"><span>☀️ Morning meal</span><i>Tap to mark done</i></button>
+              <button class="check-toggle" data-key="meal-pm"><span>🌙 Evening meal</span><i>Tap to mark done</i></button>
+            </div>
+            <ul class="care-list">
+              <li>Serve me food <strong>twice a day</strong>.</li>
+              <li>For the amount, <strong>follow the instructions on the food bag</strong>.</li>
+              <li>I often nibble from my bowl throughout the day.</li>
+              <li>Keep <strong>fresh, cool water</strong> available. I normally drink plenty.</li>
+              <li>Use <strong>flat food and water dishes</strong> so my whiskers stay unbothered.</li>
+            </ul>
+            <a class="primary-link" href="https://www.zooplus.nl/shop/katten/kattenvoer_droog/royal_canin_veterinary_diet/nieraandoeningen/314486?variantId=314486.0&abd=true&freelisting=1&utm_source=google&utm_medium=google_pmax&utm_campaign=23384920068&utm_term=314486.0&utm_content=pla_with_promotion&utm_id=23384920068_6649117141&gclsrc=aw.ds&gad_source=1&gad_campaignid=23384935611&gbraid=0AAAAAD9Xn6U47PT3oaq6cGs6eW9NaHnfh&gclid=CjwKCAjwhZDUBhBGEiwAbi5bjryPXAzG3qxEXc2309APFIud_0T_YG-YlL-uHuiPu0W4Mucv9M5NnRoCYO8QAvD_BwE" target="_blank" rel="noopener">🛒 Open Apollo’s food on Zooplus</a>
+            <p class="script small">“Please don’t freestyle my cuisine, chef.”</p>
+          </div>
+          <aside class="visual-card">
+            <img class="food-bag" src="royal-canin-renal.png" alt="Royal Canin Renal dry cat food" />
+            <div class="mini-label">Royal Canin Renal · dry food only</div>
+            <img class="mini-photo" src="apollo-2.jpg" alt="Apollo" />
+          </aside>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="2">
+        <div class="slide-grid">
+          <div class="copy">
+            <div class="eyebrow">Tip 2 of 5 · 7-Day Probiotic</div>
+            <h2>Seven days of <span>tiny tummy teamwork.</span></h2>
+            <p class="lead">For 7 days, mix my probiotic into my dry food with a little water. After day 7, it’s back to dry food only.</p>
+            <div class="tracker-card">
+              <h3>🧪 Probiotic progress</h3>
+              <div class="days" id="probiotic-days"></div>
+              <button class="ghost" id="reset-probiotic">Reset tracker</button>
+            </div>
+            <div class="rule-card">💧 A little water is just to help mix the probiotic into the food.</div>
+            <p class="script small">“One week. Seven checkmarks. Unlimited gratitude.” 🐾</p>
+          </div>
+          <div class="photo tall-photo"><img src="apollo-7.jpg" alt="Apollo sitting in soft light" /></div>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="3">
+        <div class="slide-grid">
+          <div class="copy">
+            <div class="eyebrow">Tip 3 of 5 · Spa & Fluff</div>
+            <h2>Help me keep the <span>floof fabulous.</span></h2>
+            <div class="check-stack">
+              <button class="check-toggle large" data-key="brush-week"><span>🪮 Brush Apollo</span><i>At least once a week to help prevent mats</i></button>
+              <button class="check-toggle large" data-key="paste-week"><span>🫛 Hairball paste</span><i>About two pea-sized amounts, directly in my mouth, at least once a week</i></button>
+            </div>
+            <div class="apollo-bubble">“If I am majestic, it is because someone brushed me.” ✨</div>
+          </div>
+          <div class="photo soft-circle"><img src="apollo-3.jpg" alt="Apollo showing his fluffy coat" /></div>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="4">
+        <div class="slide-grid">
+          <div class="copy">
+            <div class="eyebrow">Tip 4 of 5 · Recovery & Comfort</div>
+            <h2>Current status: <span>indoor loaf mode.</span></h2>
+            <div class="rule-card important">🏠 Since I was a bit sick, it’s best that I <strong>stay inside until my immune system recovers.</strong></div>
+            <div class="sleep-box">
+              <span class="sleep-icon">📦💤</span>
+              <h3>I love my sleep box!</h3>
+              <p>It’s one of my favorite cozy places. If you’re looking for me, there is a very good chance I’m conducting important nap research in there.</p>
+              <button class="check-toggle compact" data-key="sleep-box-check"><span>♡ Sleep box comfy & available</span><i>Tap to check</i></button>
+            </div>
+            <p class="script small">“Please respect the box. The box is sacred.”</p>
+          </div>
+          <div class="photo tall-photo"><img src="apollo-6.jpg" alt="Apollo resting indoors" /></div>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="5">
+        <div class="slide-grid">
+          <div class="copy">
+            <div class="eyebrow">Tip 5 of 5 · Health Watch</div>
+            <h2>Know my <span>normal.</span> Tell my human if it changes.</h2>
+            <div class="normal-card">
+              <strong>My usual routine:</strong>
+              <span>💩 I normally poop once a day.</span>
+              <span>🥣 I eat from my bowl throughout the day.</span>
+              <span>💧 I normally drink plenty of water.</span>
+            </div>
+            <div class="alert-list">
+              <div>⚠️ I poop less than usual or a lot more than usual</div>
+              <div>🚨 My poop is diarrhea</div>
+              <div>💧 I suddenly start drinking an extreme amount of water</div>
+              <div>🤢 I try to vomit</div>
+            </div>
+            <a class="whatsapp" id="whatsapp-link" href="#">💬 WhatsApp Apollo’s human</a>
+
+            <a class="vet-card" href="https://maps.app.goo.gl/2ZvRAJaUA2E6RtDH9" target="_blank" rel="noopener">
+              <img src="basicvets-logo.png" alt="BasicVets logo" />
+              <span>
+                <strong>Apollo’s vet · BasicVets</strong>
+                <small>Open Apollo’s vet location in Google Maps</small>
+              </span>
+              <b aria-hidden="true">↗</b>
+            </a>
+            <p class="script small">“If something feels off, send a meow-ssage. I’ll allow it.”</p>
+          </div>
+          <div class="photo soft-circle"><img src="apollo-1.jpg" alt="Apollo looking at the camera" /></div>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="6">
+        <div class="slide-grid games-grid">
+          <div class="copy">
+            <div class="eyebrow">Bonus · Play & Purr</div>
+            <h2>A little <span>fun for my hoomans.</span></h2>
+            <p class="lead">You’re doing important cat-care work, so Apollo has approved a tiny recreation break.</p>
+
+            <div class="game-board">
+              <article class="game-card">
+                <div class="game-icon">👆🐱</div>
+                <h3>Boop Counter</h3>
+                <p>How many respectful virtual nose boops can Apollo tolerate?</p>
+                <div class="boop-row">
+                  <button id="boop-btn" class="game-button" type="button">Boop Apollo</button>
+                  <strong id="boop-count">0 boops</strong>
+                </div>
+                <p id="boop-message" class="game-message">“Proceed carefully, hooman.”</p>
+              </article>
+
+              <article class="game-card">
+                <div class="game-icon">🐾</div>
+                <h3>Find the Paw</h3>
+                <p>One card is hiding Apollo’s paw. Pick wisely.</p>
+                <div class="paw-game" id="paw-game">
+                  <button type="button" aria-label="Choose card 1">📦</button>
+                  <button type="button" aria-label="Choose card 2">📦</button>
+                  <button type="button" aria-label="Choose card 3">📦</button>
+                </div>
+                <button id="paw-reset" class="ghost" type="button">Shuffle again</button>
+                <p id="paw-message" class="game-message">“My paw is somewhere very mysterious.”</p>
+              </article>
+
+              <article class="game-card">
+                <div class="game-icon">🧠</div>
+                <h3>Quick Care Quiz</h3>
+                <p id="quiz-question">What can Apollo eat?</p>
+                <div class="quiz-options" id="quiz-options">
+                  <button type="button" data-answer="wrong">A tiny treat, just once</button>
+                  <button type="button" data-answer="correct">Royal Canin Renal dry food only</button>
+                  <button type="button" data-answer="wrong">Whatever smells delicious</button>
+                </div>
+                <p id="quiz-message" class="game-message">Choose your answer, caretaker.</p>
+              </article>
+
+              <article class="game-card">
+                <div class="game-icon">😴📦</div>
+                <h3>Nap Box Meter</h3>
+                <p>How urgently does Apollo require access to his beloved sleep box?</p>
+                <div class="nap-meter">
+                  <input id="nap-slider" type="range" min="0" max="100" value="72" aria-label="Apollo nap urgency" />
+                  <div class="nap-labels"><span>Playful</span><span>Maximum loaf</span></div>
+                </div>
+                <button id="nap-check" class="game-button" type="button">Ask Apollo</button>
+                <p id="nap-message" class="game-message">“The answer is probably box.”</p>
+              </article>
+
+              <article class="game-card">
+                <div class="game-icon">🥣</div>
+                <h3>Whisker-Friendly Pick</h3>
+                <p>Which dish would Apollo approve?</p>
+                <div class="dish-game" id="dish-game">
+                  <button type="button" data-dish="deep">🥣<span>Deep bowl</span></button>
+                  <button type="button" data-dish="flat">🍽️<span>Flat plate</span></button>
+                  <button type="button" data-dish="tiny">☕<span>Tiny cup</span></button>
+                </div>
+                <p id="dish-message" class="game-message">“Remember: my whiskers have opinions.”</p>
+              </article>
+
+              <article class="game-card">
+                <div class="game-icon">💧</div>
+                <h3>Water Refresh Challenge</h3>
+                <p>Refresh Apollo’s water before the meter runs out.</p>
+                <div class="water-meter"><span id="water-fill"></span></div>
+                <div class="water-row">
+                  <button id="water-start" class="game-button" type="button">Start</button>
+                  <button id="water-refresh" class="ghost" type="button" disabled>Refresh water</button>
+                </div>
+                <p id="water-message" class="game-message">“Fresh and cool, please.”</p>
+              </article>
+            </div>
+
+            <div class="apollo-bubble">“Fun fact: every game is improved by taking a nap afterwards.” 😴</div>
+          </div>
+          <div class="photo soft-circle game-photo">
+            <img src="apollo-5.jpg" alt="Apollo being playful" />
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="deck-footer">
+      <button class="nav-arrow" id="prev" aria-label="Previous tip">← Back</button>
+      <div class="progress"><div class="progress-dots" id="progress-dots"></div><span id="progress-label">Welcome</span></div>
+      <button class="nav-arrow primary" id="next" aria-label="Next tip">Next →</button>
+    </footer>
+  </div>
+
+  <div class="celebration" id="celebration" aria-hidden="true">
+    <div class="celebration-card" role="status" aria-live="polite">
+      <div class="celebration-emoji">🎉🐾</div>
+      <strong id="celebration-title">Purr-fect!</strong>
+      <span id="celebration-text">Task complete. Apollo approves.</span>
+    </div>
+    <div class="confetti-layer" id="confetti-layer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
